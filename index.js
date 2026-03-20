@@ -1,5 +1,3 @@
-const PORT = process.env.PORT || 3000;
-
-app.listen(PORT, () => {
-  console.log("Servidor corriendo");
+app.get("/api/tweets", (req, res) => {
+  res.json(tweets);
 });
