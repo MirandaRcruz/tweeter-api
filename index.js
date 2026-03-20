@@ -4,7 +4,8 @@ const app = express();
 app.use(express.json());
 
 let tweets = [
-  { id: 1, user: "Juan", text: "Hola mundo" }
+  { id: 1, user: "Miranda", text: "Primer tweet de la API
+" }
 ];
 
 // Ruta raíz (para probar servidor)
